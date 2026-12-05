@@ -1,0 +1,41 @@
+# Build Fields
+MANUFACTURER=Google
+MODEL=Pixel 7a
+FINGERPRINT=google/lynx_beta/lynx:DEV/DP21.261120.006/17058340:user/release-keys
+BRAND=google
+PRODUCT=lynx_beta
+DEVICE=lynx
+RELEASE=DEV
+ID=DP21.261120.006
+INCREMENTAL=17058340
+TYPE=user
+TAGS=release-keys
+SECURITY_PATCH=2026-11-05
+DEVICE_INITIAL_SDK_INT=33
+
+# System Properties
+ro.build.fingerprint=google/lynx_beta/lynx:DEV/DP21.261120.006/17058340:user/release-keys
+ro.build.id=DP21.261120.006
+ro.product.device=lynx
+ro.product.name=lynx_beta
+ro.build.version.security_patch=2026-11-05
+ro.board.first_api_level=32
+ro.product.first_api_level=33
+
+# Advanced Settings
+spoofBuild=1
+spoofProps=1
+spoofProvider=0
+spoofSignature=0
+spoofVendingFinger=0
+spoofVendingSdk=0
+verboseLogs=0
+
+# Released: 2026-12-05
+# Estimated Expiry: 2027-01-16
+
+# previewMetadata:
+#   id: daifuku-beta1
+#   releaseTrackName: Android 18
+#   releaseTrackVersionName: Beta 1
+# Factory img: https://dl.google.com/developers/android/daifuku/images/factory/lynx_beta-dp21.261120.006-factory-79034124.zip
