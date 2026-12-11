@@ -1,21 +1,21 @@
 # Build Fields
 MANUFACTURER=Google
 MODEL=Pixel 11 Pro Fold
-FINGERPRINT=google/yogi_beta/yogi:17/DP11.261109.008/17035420:user/release-keys
+FINGERPRINT=google/yogi_beta/yogi:17/DP11.261109.008.A1/17161117:user/release-keys
 BRAND=google
 PRODUCT=yogi_beta
 DEVICE=yogi
 RELEASE=17
-ID=DP11.261109.008
-INCREMENTAL=17035420
+ID=DP11.261109.008.A1
+INCREMENTAL=17161117
 TYPE=user
 TAGS=release-keys
 SECURITY_PATCH=2026-11-05
 DEVICE_INITIAL_SDK_INT=37
 
 # System Properties
-ro.build.fingerprint=google/yogi_beta/yogi:17/DP11.261109.008/17035420:user/release-keys
-ro.build.id=DP11.261109.008
+ro.build.fingerprint=google/yogi_beta/yogi:17/DP11.261109.008.A1/17161117:user/release-keys
+ro.build.id=DP11.261109.008.A1
 ro.product.device=yogi
 ro.product.name=yogi_beta
 ro.build.version.security_patch=2026-11-05
@@ -31,11 +31,11 @@ spoofVendingFinger=0
 spoofVendingSdk=0
 verboseLogs=0
 
-# Released: 2026-12-02
-# Estimated Expiry: 2027-01-13
+# Released: 2026-12-11
+# Estimated Expiry: 2027-01-22
 
 # previewMetadata:
-#   id: cinnamonbun-qpr3-beta5
+#   id: cinnamonbun-qpr3-beta5.1
 #   releaseTrackName: Android 17 QPR3
-#   releaseTrackVersionName: Beta 5
-# Factory img: https://dl.google.com/developers/android/cinnamonbun/images/factory/yogi_beta-dp11.261109.008-factory-7b46911f.zip
+#   releaseTrackVersionName: Beta 5.1
+# Factory img: https://dl.google.com/developers/android/cinnamonbun/images/factory/yogi_beta-dp11.261109.008.a1-factory-dabbe139.zip
