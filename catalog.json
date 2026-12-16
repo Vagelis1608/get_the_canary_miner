@@ -2,7 +2,7 @@
   "canaries": {
     "akita": {
       "name": "Pixel 8a",
-      "updated": "1794677639",
+      "updated": "1797405994",
       "initSDK": "34",
       "releases": [
         {
@@ -143,12 +143,21 @@
           "releaseDate": "2026-11-14",
           "securityDate": "2026-11-05",
           "url": "https://dl.google.com/developers/android/CANARY/images/factory/akita_beta-zp11.261016.008-factory-4286cfdf.zip"
+        },
+        {
+          "releaseId": "canary-202612",
+          "target": "akita_beta-user",
+          "buildName": "ZP11.261120.006",
+          "buildId": "17159518",
+          "releaseDate": "2026-12-16",
+          "securityDate": "2026-12-05",
+          "url": "https://dl.google.com/developers/android/CANARY/images/factory/akita_beta-zp11.261120.006-factory-0d9bfd86.zip"
         }
       ]
     },
     "blazer": {
       "name": "Pixel 10 Pro",
-      "updated": "1794678496",
+      "updated": "1797408003",
       "initSDK": "36",
       "releases": [
         {
@@ -268,12 +277,21 @@
           "releaseDate": "2026-11-14",
           "securityDate": "2026-11-05",
           "url": "https://dl.google.com/developers/android/CANARY/images/factory/blazer_beta-zp11.261016.008-factory-5ec477d1.zip"
+        },
+        {
+          "releaseId": "canary-202612",
+          "target": "blazer_beta-user",
+          "buildName": "ZP11.261120.006",
+          "buildId": "17159518",
+          "releaseDate": "2026-12-16",
+          "securityDate": "2026-12-05",
+          "url": "https://dl.google.com/developers/android/CANARY/images/factory/blazer_beta-zp11.261120.006-factory-6551cdc0.zip"
         }
       ]
     },
     "bluejay": {
       "name": "Pixel 6a",
-      "updated": "1794676479",
+      "updated": "1797403594",
       "initSDK": "32",
       "releases": [
         {
@@ -414,12 +432,21 @@
           "releaseDate": "2026-11-14",
           "securityDate": "2026-11-05",
           "url": "https://dl.google.com/developers/android/CANARY/images/factory/bluejay_beta-zp11.261016.008-factory-047d574c.zip"
+        },
+        {
+          "releaseId": "canary-202612",
+          "target": "bluejay_beta-user",
+          "buildName": "ZP11.261120.006",
+          "buildId": "17159518",
+          "releaseDate": "2026-12-16",
+          "securityDate": "2026-12-05",
+          "url": "https://dl.google.com/developers/android/CANARY/images/factory/bluejay_beta-zp11.261120.006-factory-530e4111.zip"
         }
       ]
     },
     "caiman": {
       "name": "Pixel 9 Pro",
-      "updated": "1794677856",
+      "updated": "1797406511",
       "initSDK": "34",
       "releases": [
         {
@@ -560,12 +587,21 @@
           "releaseDate": "2026-11-14",
           "securityDate": "2026-11-05",
           "url": "https://dl.google.com/developers/android/CANARY/images/factory/caiman_beta-zp11.261016.008-factory-e5feae4a.zip"
+        },
+        {
+          "releaseId": "canary-202612",
+          "target": "caiman_beta-user",
+          "buildName": "ZP11.261120.006",
+          "buildId": "17159518",
+          "releaseDate": "2026-12-16",
+          "securityDate": "2026-12-05",
+          "url": "https://dl.google.com/developers/android/CANARY/images/factory/caiman_beta-zp11.261120.006-factory-3a08a74f.zip"
         }
       ]
     },
     "cheetah": {
       "name": "Pixel 7 Pro",
-      "updated": "1794676737",
+      "updated": "1797404239",
       "initSDK": "33",
       "releases": [
         {
@@ -706,12 +742,21 @@
           "releaseDate": "2026-11-14",
           "securityDate": "2026-11-05",
           "url": "https://dl.google.com/developers/android/CANARY/images/factory/cheetah_beta-zp11.261016.008-factory-0a9e3035.zip"
+        },
+        {
+          "releaseId": "canary-202612",
+          "target": "cheetah_beta-user",
+          "buildName": "ZP11.261120.006",
+          "buildId": "17159518",
+          "releaseDate": "2026-12-16",
+          "securityDate": "2026-12-05",
+          "url": "https://dl.google.com/developers/android/CANARY/images/factory/cheetah_beta-zp11.261120.006-factory-68506acb.zip"
         }
       ]
     },
     "comet": {
       "name": "Pixel 9 Pro Fold",
-      "updated": "1794678052",
+      "updated": "1797407003",
       "initSDK": "34",
       "releases": [
         {
@@ -852,12 +897,21 @@
           "releaseDate": "2026-11-14",
           "securityDate": "2026-11-05",
           "url": "https://dl.google.com/developers/android/CANARY/images/factory/comet_beta-zp11.261016.008-factory-ab594f82.zip"
+        },
+        {
+          "releaseId": "canary-202612",
+          "target": "comet_beta-user",
+          "buildName": "ZP11.261120.006",
+          "buildId": "17159518",
+          "releaseDate": "2026-12-16",
+          "securityDate": "2026-12-05",
+          "url": "https://dl.google.com/developers/android/CANARY/images/factory/comet_beta-zp11.261120.006-factory-9d902b01.zip"
         }
       ]
     },
     "felix": {
       "name": "Pixel Fold",
-      "updated": "1794676947",
+      "updated": "1797404871",
       "initSDK": "33",
       "releases": [
         {
@@ -998,12 +1052,21 @@
           "releaseDate": "2026-11-14",
           "securityDate": "2026-11-05",
           "url": "https://dl.google.com/developers/android/CANARY/images/factory/felix_beta-zp11.261016.008-factory-b76dea96.zip"
+        },
+        {
+          "releaseId": "canary-202612",
+          "target": "felix_beta-user",
+          "buildName": "ZP11.261120.006",
+          "buildId": "17159518",
+          "releaseDate": "2026-12-16",
+          "securityDate": "2026-12-05",
+          "url": "https://dl.google.com/developers/android/CANARY/images/factory/felix_beta-zp11.261120.006-factory-7543c0df.zip"
         }
       ]
     },
     "frankel": {
       "name": "Pixel 10",
-      "updated": "1794678296",
+      "updated": "1797407618",
       "initSDK": "36",
       "releases": [
         {
@@ -1123,12 +1186,21 @@
           "releaseDate": "2026-11-14",
           "securityDate": "2026-11-05",
           "url": "https://dl.google.com/developers/android/CANARY/images/factory/frankel_beta-zp11.261016.008-factory-45c8c8f8.zip"
+        },
+        {
+          "releaseId": "canary-202612",
+          "target": "frankel_beta-user",
+          "buildName": "ZP11.261120.006",
+          "buildId": "17159518",
+          "releaseDate": "2026-12-16",
+          "securityDate": "2026-12-05",
+          "url": "https://dl.google.com/developers/android/CANARY/images/factory/frankel_beta-zp11.261120.006-factory-265c71fb.zip"
         }
       ]
     },
     "husky": {
       "name": "Pixel 8 Pro",
-      "updated": "1794677367",
+      "updated": "1797405750",
       "initSDK": "34",
       "releases": [
         {
@@ -1269,12 +1341,21 @@
           "releaseDate": "2026-11-14",
           "securityDate": "2026-11-05",
           "url": "https://dl.google.com/developers/android/CANARY/images/factory/husky_beta-zp11.261016.008-factory-76919a2c.zip"
+        },
+        {
+          "releaseId": "canary-202612",
+          "target": "husky_beta-user",
+          "buildName": "ZP11.261120.006",
+          "buildId": "17159518",
+          "releaseDate": "2026-12-16",
+          "securityDate": "2026-12-05",
+          "url": "https://dl.google.com/developers/android/CANARY/images/factory/husky_beta-zp11.261120.006-factory-b81fa91f.zip"
         }
       ]
     },
     "komodo": {
       "name": "Pixel 9 Pro XL",
-      "updated": "1794677953",
+      "updated": "1797406759",
       "initSDK": "34",
       "releases": [
         {
@@ -1415,12 +1496,21 @@
           "releaseDate": "2026-11-14",
           "securityDate": "2026-11-05",
           "url": "https://dl.google.com/developers/android/CANARY/images/factory/komodo_beta-zp11.261016.008-factory-5b601f5c.zip"
+        },
+        {
+          "releaseId": "canary-202612",
+          "target": "komodo_beta-user",
+          "buildName": "ZP11.261120.006",
+          "buildId": "17159518",
+          "releaseDate": "2026-12-16",
+          "securityDate": "2026-12-05",
+          "url": "https://dl.google.com/developers/android/CANARY/images/factory/komodo_beta-zp11.261120.006-factory-565fb284.zip"
         }
       ]
     },
     "lynx": {
       "name": "Pixel 7a",
-      "updated": "1794676861",
+      "updated": "1797404536",
       "initSDK": "33",
       "releases": [
         {
@@ -1561,12 +1651,21 @@
           "releaseDate": "2026-11-14",
           "securityDate": "2026-11-05",
           "url": "https://dl.google.com/developers/android/CANARY/images/factory/lynx_beta-zp11.261016.008-factory-57c1c137.zip"
+        },
+        {
+          "releaseId": "canary-202612",
+          "target": "lynx_beta-user",
+          "buildName": "ZP11.261120.006",
+          "buildId": "17159518",
+          "releaseDate": "2026-12-16",
+          "securityDate": "2026-12-05",
+          "url": "https://dl.google.com/developers/android/CANARY/images/factory/lynx_beta-zp11.261120.006-factory-80d257f0.zip"
         }
       ]
     },
     "mustang": {
       "name": "Pixel 10 Pro XL",
-      "updated": "1794678810",
+      "updated": "1797408430",
       "initSDK": "36",
       "releases": [
         {
@@ -1686,6 +1785,15 @@
           "releaseDate": "2026-11-14",
           "securityDate": "2026-11-05",
           "url": "https://dl.google.com/developers/android/CANARY/images/factory/mustang_beta-zp11.261016.008-factory-bd0f5f89.zip"
+        },
+        {
+          "releaseId": "canary-202612",
+          "target": "mustang_beta-user",
+          "buildName": "ZP11.261120.006",
+          "buildId": "17159518",
+          "releaseDate": "2026-12-16",
+          "securityDate": "2026-12-05",
+          "url": "https://dl.google.com/developers/android/CANARY/images/factory/mustang_beta-zp11.261120.006-factory-4c3750eb.zip"
         }
       ]
     },
@@ -1809,7 +1917,7 @@
     },
     "panther": {
       "name": "Pixel 7",
-      "updated": "1794676612",
+      "updated": "1797403921",
       "initSDK": "33",
       "releases": [
         {
@@ -1950,12 +2058,21 @@
           "releaseDate": "2026-11-14",
           "securityDate": "2026-11-05",
           "url": "https://dl.google.com/developers/android/CANARY/images/factory/panther_beta-zp11.261016.008-factory-b3315e03.zip"
+        },
+        {
+          "releaseId": "canary-202612",
+          "target": "panther_beta-user",
+          "buildName": "ZP11.261120.006",
+          "buildId": "17159518",
+          "releaseDate": "2026-12-16",
+          "securityDate": "2026-12-05",
+          "url": "https://dl.google.com/developers/android/CANARY/images/factory/panther_beta-zp11.261120.006-factory-4dd55087.zip"
         }
       ]
     },
     "rango": {
       "name": "Pixel 10 Pro Fold",
-      "updated": "1794679039",
+      "updated": "1797408788",
       "initSDK": "36",
       "releases": [
         {
@@ -2068,6 +2185,15 @@
           "releaseDate": "2026-11-14",
           "securityDate": "2026-11-05",
           "url": "https://dl.google.com/developers/android/CANARY/images/factory/rango_beta-zp11.261016.008-factory-b64fe9e8.zip"
+        },
+        {
+          "releaseId": "canary-202612",
+          "target": "rango_beta-user",
+          "buildName": "ZP11.261120.006",
+          "buildId": "17159518",
+          "releaseDate": "2026-12-16",
+          "securityDate": "2026-12-05",
+          "url": "https://dl.google.com/developers/android/CANARY/images/factory/rango_beta-zp11.261120.006-factory-4f9ce6c6.zip"
         }
       ]
     },
@@ -2191,7 +2317,7 @@
     },
     "shiba": {
       "name": "Pixel 8",
-      "updated": "1794677218",
+      "updated": "1797405457",
       "initSDK": "34",
       "releases": [
         {
@@ -2332,12 +2458,21 @@
           "releaseDate": "2026-11-14",
           "securityDate": "2026-11-05",
           "url": "https://dl.google.com/developers/android/CANARY/images/factory/shiba_beta-zp11.261016.008-factory-5ba95cfc.zip"
+        },
+        {
+          "releaseId": "canary-202612",
+          "target": "shiba_beta-user",
+          "buildName": "ZP11.261120.006",
+          "buildId": "17159518",
+          "releaseDate": "2026-12-16",
+          "securityDate": "2026-12-05",
+          "url": "https://dl.google.com/developers/android/CANARY/images/factory/shiba_beta-zp11.261120.006-factory-904e8e91.zip"
         }
       ]
     },
     "tangorpro": {
       "name": "Pixel Tablet",
-      "updated": "1794677104",
+      "updated": "1797405159",
       "initSDK": "33",
       "releases": [
         {
@@ -2478,12 +2613,21 @@
           "releaseDate": "2026-11-14",
           "securityDate": "2026-11-05",
           "url": "https://dl.google.com/developers/android/CANARY/images/factory/tangorpro_beta-zp11.261016.008-factory-ca548b89.zip"
+        },
+        {
+          "releaseId": "canary-202612",
+          "target": "tangorpro_beta-user",
+          "buildName": "ZP11.261120.006",
+          "buildId": "17159518",
+          "releaseDate": "2026-12-16",
+          "securityDate": "2026-12-05",
+          "url": "https://dl.google.com/developers/android/CANARY/images/factory/tangorpro_beta-zp11.261120.006-factory-bea197ef.zip"
         }
       ]
     },
     "tegu": {
       "name": "Pixel 9a",
-      "updated": "1794678146",
+      "updated": "1797407225",
       "initSDK": "35",
       "releases": [
         {
@@ -2624,12 +2768,21 @@
           "releaseDate": "2026-11-14",
           "securityDate": "2026-11-05",
           "url": "https://dl.google.com/developers/android/CANARY/images/factory/tegu_beta-zp11.261016.008-factory-28d56d15.zip"
+        },
+        {
+          "releaseId": "canary-202612",
+          "target": "tegu_beta-user",
+          "buildName": "ZP11.261120.006",
+          "buildId": "17159518",
+          "releaseDate": "2026-12-16",
+          "securityDate": "2026-12-05",
+          "url": "https://dl.google.com/developers/android/CANARY/images/factory/tegu_beta-zp11.261120.006-factory-fecd7c6d.zip"
         }
       ]
     },
     "tokay": {
       "name": "Pixel 9",
-      "updated": "1794677754",
+      "updated": "1797406261",
       "initSDK": "34",
       "releases": [
         {
@@ -2770,12 +2923,21 @@
           "releaseDate": "2026-11-14",
           "securityDate": "2026-11-05",
           "url": "https://dl.google.com/developers/android/CANARY/images/factory/tokay_beta-zp11.261016.008-factory-ac6127c1.zip"
+        },
+        {
+          "releaseId": "canary-202612",
+          "target": "tokay_beta-user",
+          "buildName": "ZP11.261120.006",
+          "buildId": "17159518",
+          "releaseDate": "2026-12-16",
+          "securityDate": "2026-12-05",
+          "url": "https://dl.google.com/developers/android/CANARY/images/factory/tokay_beta-zp11.261120.006-factory-e85b94d6.zip"
         }
       ]
     },
     "stallion": {
       "name": "Pixel 10a",
-      "updated": "1794680144",
+      "updated": "1797410550",
       "initSDK": "35",
       "releases": [
         {
@@ -2840,6 +3002,15 @@
           "releaseDate": "2026-11-14",
           "securityDate": "2026-11-05",
           "url": "https://dl.google.com/developers/android/CANARY/images/factory/stallion_beta-zp11.261016.008-factory-ac3f7bd9.zip"
+        },
+        {
+          "releaseId": "canary-202612",
+          "target": "stallion_beta-user",
+          "buildName": "ZP11.261120.006",
+          "buildId": "17159518",
+          "releaseDate": "2026-12-16",
+          "securityDate": "2026-12-05",
+          "url": "https://dl.google.com/developers/android/CANARY/images/factory/stallion_beta-zp11.261120.006-factory-499acaf2.zip"
         }
       ]
     },

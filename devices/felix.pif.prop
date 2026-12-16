@@ -1,24 +1,24 @@
 # Build Fields
 MANUFACTURER=Google
 MODEL=Pixel Fold
-FINGERPRINT=google/felix_beta/felix:CANARY/ZP11.261016.008/16754936:user/release-keys
+FINGERPRINT=google/felix_beta/felix:CANARY/ZP11.261120.006/17159518:user/release-keys
 BRAND=google
 PRODUCT=felix_beta
 DEVICE=felix
 RELEASE=CANARY
-ID=ZP11.261016.008
-INCREMENTAL=16754936
+ID=ZP11.261120.006
+INCREMENTAL=17159518
 TYPE=user
 TAGS=release-keys
-SECURITY_PATCH=2026-11-05
+SECURITY_PATCH=2026-12-05
 DEVICE_INITIAL_SDK_INT=33
 
 # System Properties
-ro.build.fingerprint=google/felix_beta/felix:CANARY/ZP11.261016.008/16754936:user/release-keys
-ro.build.id=ZP11.261016.008
+ro.build.fingerprint=google/felix_beta/felix:CANARY/ZP11.261120.006/17159518:user/release-keys
+ro.build.id=ZP11.261120.006
 ro.product.device=felix
 ro.product.name=felix_beta
-ro.build.version.security_patch=2026-11-05
+ro.build.version.security_patch=2026-12-05
 ro.board.first_api_level=32
 ro.product.first_api_level=33
 
@@ -31,11 +31,11 @@ spoofVendingFinger=0
 spoofVendingSdk=0
 verboseLogs=0
 
-# Released: 2026-11-14
-# Estimated Expiry: 2026-12-26
+# Released: 2026-12-16
+# Estimated Expiry: 2027-01-27
 
 # previewMetadata:
-#   id: canary-202611
+#   id: canary-202612
 #   releaseTrackName: Android Canary
-#   releaseTrackVersionName: Canary 202611
-# Factory img: https://dl.google.com/developers/android/CANARY/images/factory/felix_beta-zp11.261016.008-factory-b76dea96.zip
+#   releaseTrackVersionName: Canary 202612
+# Factory img: https://dl.google.com/developers/android/CANARY/images/factory/felix_beta-zp11.261120.006-factory-7543c0df.zip
