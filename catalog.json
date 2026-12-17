@@ -3118,7 +3118,7 @@
   "betas": {
     "akita": {
       "name": "Pixel 8a",
-      "updated": "1796994229",
+      "updated": "1797467473",
       "initSDK": "34",
       "releases": [
         {
@@ -3600,12 +3600,21 @@
           "releaseDate": "2026-12-11",
           "securityDate": "2026-11-05",
           "url": "https://dl.google.com/developers/android/cinnamonbun/images/factory/akita_beta-dp11.261109.008.a1-factory-d635b3fb.zip"
+        },
+        {
+          "releaseId": "cinnamonbun-qpr3-beta6",
+          "target": "akita_beta-user",
+          "buildName": "DP11.261109.014",
+          "buildId": "17195202",
+          "releaseDate": "2026-12-17",
+          "securityDate": "2026-12-05",
+          "url": "https://dl.google.com/developers/android/cinnamonbun/images/factory/akita_beta-dp11.261109.014-factory-1eb3084c.zip"
         }
       ]
     },
     "blazer": {
       "name": "Pixel 10 Pro",
-      "updated": "1796998979",
+      "updated": "1797471705",
       "initSDK": "36",
       "releases": [
         {
@@ -3856,12 +3865,21 @@
           "releaseDate": "2026-12-11",
           "securityDate": "2026-11-05",
           "url": "https://dl.google.com/developers/android/cinnamonbun/images/factory/blazer_beta-dp11.261109.008.a1-factory-1b1cd8a5.zip"
+        },
+        {
+          "releaseId": "cinnamonbun-qpr3-beta6",
+          "target": "blazer_beta-user",
+          "buildName": "DP11.261109.014",
+          "buildId": "17195202",
+          "releaseDate": "2026-12-17",
+          "securityDate": "2026-12-05",
+          "url": "https://dl.google.com/developers/android/cinnamonbun/images/factory/blazer_beta-dp11.261109.014-factory-3fbf5867.zip"
         }
       ]
     },
     "bluejay": {
       "name": "Pixel 6a",
-      "updated": "1796991339",
+      "updated": "1797464736",
       "initSDK": "32",
       "releases": [
         {
@@ -4124,12 +4142,21 @@
           "releaseDate": "2026-12-11",
           "securityDate": "2026-11-05",
           "url": "https://dl.google.com/developers/android/cinnamonbun/images/factory/bluejay_beta-dp11.261109.008.a1-factory-8385da0a.zip"
+        },
+        {
+          "releaseId": "cinnamonbun-qpr3-beta6",
+          "target": "bluejay_beta-user",
+          "buildName": "DP11.261109.014",
+          "buildId": "17195202",
+          "releaseDate": "2026-12-16",
+          "securityDate": "2026-12-05",
+          "url": "https://dl.google.com/developers/android/cinnamonbun/images/factory/bluejay_beta-dp11.261109.014-factory-8f7ab25b.zip"
         }
       ]
     },
     "caiman": {
       "name": "Pixel 9 Pro",
-      "updated": "1796995006",
+      "updated": "1797468491",
       "initSDK": "34",
       "releases": [
         {
@@ -4548,12 +4575,21 @@
           "releaseDate": "2026-12-11",
           "securityDate": "2026-11-05",
           "url": "https://dl.google.com/developers/android/cinnamonbun/images/factory/caiman_beta-dp11.261109.008.a1-factory-858935b8.zip"
+        },
+        {
+          "releaseId": "cinnamonbun-qpr3-beta6",
+          "target": "caiman_beta-user",
+          "buildName": "DP11.261109.014",
+          "buildId": "17195202",
+          "releaseDate": "2026-12-17",
+          "securityDate": "2026-12-05",
+          "url": "https://dl.google.com/developers/android/cinnamonbun/images/factory/caiman_beta-dp11.261109.014-factory-defce0a9.zip"
         }
       ]
     },
     "cheetah": {
       "name": "Pixel 7 Pro",
-      "updated": "1796992076",
+      "updated": "1797465141",
       "initSDK": "33",
       "releases": [
         {
@@ -5266,12 +5302,21 @@
           "releaseDate": "2026-12-11",
           "securityDate": "2026-11-05",
           "url": "https://dl.google.com/developers/android/cinnamonbun/images/factory/cheetah_beta-dp11.261109.008.a1-factory-0ad9b14c.zip"
+        },
+        {
+          "releaseId": "cinnamonbun-qpr3-beta6",
+          "target": "cheetah_beta-user",
+          "buildName": "DP11.261109.014",
+          "buildId": "17195202",
+          "releaseDate": "2026-12-16",
+          "securityDate": "2026-12-05",
+          "url": "https://dl.google.com/developers/android/cinnamonbun/images/factory/cheetah_beta-dp11.261109.014-factory-90043436.zip"
         }
       ]
     },
     "comet": {
       "name": "Pixel 9 Pro Fold",
-      "updated": "1796995671",
+      "updated": "1797469287",
       "initSDK": "34",
       "releases": [
         {
@@ -5690,12 +5735,21 @@
           "releaseDate": "2026-12-11",
           "securityDate": "2026-11-05",
           "url": "https://dl.google.com/developers/android/cinnamonbun/images/factory/comet_beta-dp11.261109.008.a1-factory-85ad0e91.zip"
+        },
+        {
+          "releaseId": "cinnamonbun-qpr3-beta6",
+          "target": "comet_beta-user",
+          "buildName": "DP11.261109.014",
+          "buildId": "17195202",
+          "releaseDate": "2026-12-17",
+          "securityDate": "2026-12-05",
+          "url": "https://dl.google.com/developers/android/cinnamonbun/images/factory/comet_beta-dp11.261109.014-factory-44e13490.zip"
         }
       ]
     },
     "felix": {
       "name": "Pixel Fold",
-      "updated": "1796992759",
+      "updated": "1797465814",
       "initSDK": "33",
       "releases": [
         {
@@ -6345,12 +6399,21 @@
           "releaseDate": "2026-12-11",
           "securityDate": "2026-11-05",
           "url": "https://dl.google.com/developers/android/cinnamonbun/images/factory/felix_beta-dp11.261109.008.a1-factory-04adae76.zip"
+        },
+        {
+          "releaseId": "cinnamonbun-qpr3-beta6",
+          "target": "felix_beta-user",
+          "buildName": "DP11.261109.014",
+          "buildId": "17195202",
+          "releaseDate": "2026-12-17",
+          "securityDate": "2026-12-05",
+          "url": "https://dl.google.com/developers/android/cinnamonbun/images/factory/felix_beta-dp11.261109.014-factory-5eef1854.zip"
         }
       ]
     },
     "frankel": {
       "name": "Pixel 10",
-      "updated": "1796997734",
+      "updated": "1797470396",
       "initSDK": "36",
       "releases": [
         {
@@ -6601,12 +6664,21 @@
           "releaseDate": "2026-12-11",
           "securityDate": "2026-11-05",
           "url": "https://dl.google.com/developers/android/cinnamonbun/images/factory/frankel_beta-dp11.261109.008.a1-factory-80c5d3cf.zip"
+        },
+        {
+          "releaseId": "cinnamonbun-qpr3-beta6",
+          "target": "frankel_beta-user",
+          "buildName": "DP11.261109.014",
+          "buildId": "17195202",
+          "releaseDate": "2026-12-17",
+          "securityDate": "2026-12-05",
+          "url": "https://dl.google.com/developers/android/cinnamonbun/images/factory/frankel_beta-dp11.261109.014-factory-02ae83d4.zip"
         }
       ]
     },
     "husky": {
       "name": "Pixel 8 Pro",
-      "updated": "1796993842",
+      "updated": "1797466979",
       "initSDK": "34",
       "releases": [
         {
@@ -7214,12 +7286,21 @@
           "releaseDate": "2026-12-11",
           "securityDate": "2026-11-05",
           "url": "https://dl.google.com/developers/android/cinnamonbun/images/factory/husky_beta-dp11.261109.008.a1-factory-0b274b6f.zip"
+        },
+        {
+          "releaseId": "cinnamonbun-qpr3-beta6",
+          "target": "husky_beta-user",
+          "buildName": "DP11.261109.014",
+          "buildId": "17195202",
+          "releaseDate": "2026-12-17",
+          "securityDate": "2026-12-05",
+          "url": "https://dl.google.com/developers/android/cinnamonbun/images/factory/husky_beta-dp11.261109.014-factory-25ec8659.zip"
         }
       ]
     },
     "komodo": {
       "name": "Pixel 9 Pro XL",
-      "updated": "1796995336",
+      "updated": "1797469085",
       "initSDK": "34",
       "releases": [
         {
@@ -7645,12 +7726,21 @@
           "releaseDate": "2026-12-11",
           "securityDate": "2026-11-05",
           "url": "https://dl.google.com/developers/android/cinnamonbun/images/factory/komodo_beta-dp11.261109.008.a1-factory-ffe1a60b.zip"
+        },
+        {
+          "releaseId": "cinnamonbun-qpr3-beta6",
+          "target": "komodo_beta-user",
+          "buildName": "DP11.261109.014",
+          "buildId": "17195202",
+          "releaseDate": "2026-12-17",
+          "securityDate": "2026-12-05",
+          "url": "https://dl.google.com/developers/android/cinnamonbun/images/factory/komodo_beta-dp11.261109.014-factory-77fa1e57.zip"
         }
       ]
     },
     "lynx": {
       "name": "Pixel 7a",
-      "updated": "1796992455",
+      "updated": "1797465337",
       "initSDK": "33",
       "releases": [
         {
@@ -8314,12 +8404,21 @@
           "releaseDate": "2026-12-11",
           "securityDate": "2026-11-05",
           "url": "https://dl.google.com/developers/android/cinnamonbun/images/factory/lynx_beta-dp11.261109.008.a1-factory-50e03657.zip"
+        },
+        {
+          "releaseId": "cinnamonbun-qpr3-beta6",
+          "target": "lynx_beta-user",
+          "buildName": "DP11.261109.014",
+          "buildId": "17195202",
+          "releaseDate": "2026-12-16",
+          "securityDate": "2026-12-05",
+          "url": "https://dl.google.com/developers/android/cinnamonbun/images/factory/lynx_beta-dp11.261109.014-factory-562a431f.zip"
         }
       ]
     },
     "mustang": {
       "name": "Pixel 10 Pro XL",
-      "updated": "1797000215",
+      "updated": "1797473015",
       "initSDK": "36",
       "releases": [
         {
@@ -8570,6 +8669,15 @@
           "releaseDate": "2026-12-11",
           "securityDate": "2026-11-05",
           "url": "https://dl.google.com/developers/android/cinnamonbun/images/factory/mustang_beta-dp11.261109.008.a1-factory-7f5de01a.zip"
+        },
+        {
+          "releaseId": "cinnamonbun-qpr3-beta6",
+          "target": "mustang_beta-user",
+          "buildName": "DP11.261109.014",
+          "buildId": "17195202",
+          "releaseDate": "2026-12-17",
+          "securityDate": "2026-12-05",
+          "url": "https://dl.google.com/developers/android/cinnamonbun/images/factory/mustang_beta-dp11.261109.014-factory-d6e445fb.zip"
         }
       ]
     },
@@ -9205,7 +9313,7 @@
     },
     "panther": {
       "name": "Pixel 7",
-      "updated": "1796991789",
+      "updated": "1797464939",
       "initSDK": "33",
       "releases": [
         {
@@ -9918,12 +10026,21 @@
           "releaseDate": "2026-12-11",
           "securityDate": "2026-11-05",
           "url": "https://dl.google.com/developers/android/cinnamonbun/images/factory/panther_beta-dp11.261109.008.a1-factory-8f761847.zip"
+        },
+        {
+          "releaseId": "cinnamonbun-qpr3-beta6",
+          "target": "panther_beta-user",
+          "buildName": "DP11.261109.014",
+          "buildId": "17195202",
+          "releaseDate": "2026-12-16",
+          "securityDate": "2026-12-05",
+          "url": "https://dl.google.com/developers/android/cinnamonbun/images/factory/panther_beta-dp11.261109.014-factory-233033b3.zip"
         }
       ]
     },
     "rango": {
       "name": "Pixel 10 Pro Fold",
-      "updated": "1797000468",
+      "updated": "1797473292",
       "initSDK": "36",
       "releases": [
         {
@@ -10167,6 +10284,15 @@
           "releaseDate": "2026-12-11",
           "securityDate": "2026-11-05",
           "url": "https://dl.google.com/developers/android/cinnamonbun/images/factory/rango_beta-dp11.261109.008.a1-factory-8170f67f.zip"
+        },
+        {
+          "releaseId": "cinnamonbun-qpr3-beta6",
+          "target": "rango_beta-user",
+          "buildName": "DP11.261109.014",
+          "buildId": "17195202",
+          "releaseDate": "2026-12-17",
+          "securityDate": "2026-12-05",
+          "url": "https://dl.google.com/developers/android/cinnamonbun/images/factory/rango_beta-dp11.261109.014-factory-e298a88d.zip"
         }
       ]
     },
@@ -10795,7 +10921,7 @@
     },
     "shiba": {
       "name": "Pixel 8",
-      "updated": "1796993499",
+      "updated": "1797466491",
       "initSDK": "34",
       "releases": [
         {
@@ -11396,12 +11522,21 @@
           "releaseDate": "2026-12-11",
           "securityDate": "2026-11-05",
           "url": "https://dl.google.com/developers/android/cinnamonbun/images/factory/shiba_beta-dp11.261109.008.a1-factory-9193fd25.zip"
+        },
+        {
+          "releaseId": "cinnamonbun-qpr3-beta6",
+          "target": "shiba_beta-user",
+          "buildName": "DP11.261109.014",
+          "buildId": "17195202",
+          "releaseDate": "2026-12-17",
+          "securityDate": "2026-12-05",
+          "url": "https://dl.google.com/developers/android/cinnamonbun/images/factory/shiba_beta-dp11.261109.014-factory-1284f7e6.zip"
         }
       ]
     },
     "tangorpro": {
       "name": "Pixel Tablet",
-      "updated": "1796993026",
+      "updated": "1797466297",
       "initSDK": "33",
       "releases": [
         {
@@ -12051,12 +12186,21 @@
           "releaseDate": "2026-12-11",
           "securityDate": "2026-11-05",
           "url": "https://dl.google.com/developers/android/cinnamonbun/images/factory/tangorpro_beta-dp11.261109.008.a1-factory-3cb47df4.zip"
+        },
+        {
+          "releaseId": "cinnamonbun-qpr3-beta6",
+          "target": "tangorpro_beta-user",
+          "buildName": "DP11.261109.014",
+          "buildId": "17195202",
+          "releaseDate": "2026-12-17",
+          "securityDate": "2026-12-05",
+          "url": "https://dl.google.com/developers/android/cinnamonbun/images/factory/tangorpro_beta-dp11.261109.014-factory-dae5c3da.zip"
         }
       ]
     },
     "tegu": {
       "name": "Pixel 9a",
-      "updated": "1796996229",
+      "updated": "1797469765",
       "initSDK": "35",
       "releases": [
         {
@@ -12370,12 +12514,21 @@
           "releaseDate": "2026-12-11",
           "securityDate": "2026-11-05",
           "url": "https://dl.google.com/developers/android/cinnamonbun/images/factory/tegu_beta-dp11.261109.008.a1-factory-f9b690c8.zip"
+        },
+        {
+          "releaseId": "cinnamonbun-qpr3-beta6",
+          "target": "tegu_beta-user",
+          "buildName": "DP11.261109.014",
+          "buildId": "17195202",
+          "releaseDate": "2026-12-17",
+          "securityDate": "2026-12-05",
+          "url": "https://dl.google.com/developers/android/cinnamonbun/images/factory/tegu_beta-dp11.261109.014-factory-65b78649.zip"
         }
       ]
     },
     "tokay": {
       "name": "Pixel 9",
-      "updated": "1796994645",
+      "updated": "1797467993",
       "initSDK": "34",
       "releases": [
         {
@@ -12808,12 +12961,21 @@
           "releaseDate": "2026-12-11",
           "securityDate": "2026-11-05",
           "url": "https://dl.google.com/developers/android/cinnamonbun/images/factory/tokay_beta-dp11.261109.008.a1-factory-c48f1646.zip"
+        },
+        {
+          "releaseId": "cinnamonbun-qpr3-beta6",
+          "target": "tokay_beta-user",
+          "buildName": "DP11.261109.014",
+          "buildId": "17195202",
+          "releaseDate": "2026-12-17",
+          "securityDate": "2026-12-05",
+          "url": "https://dl.google.com/developers/android/cinnamonbun/images/factory/tokay_beta-dp11.261109.014-factory-e248e512.zip"
         }
       ]
     },
     "stallion": {
       "name": "Pixel 10a",
-      "updated": "1797004586",
+      "updated": "1797477623",
       "initSDK": "35",
       "releases": [
         {
@@ -12986,6 +13148,15 @@
           "releaseDate": "2026-12-11",
           "securityDate": "2026-11-05",
           "url": "https://dl.google.com/developers/android/cinnamonbun/images/factory/stallion_beta-dp11.261109.008.a1-factory-9fcf21cf.zip"
+        },
+        {
+          "releaseId": "cinnamonbun-qpr3-beta6",
+          "target": "stallion_beta-user",
+          "buildName": "DP11.261109.014",
+          "buildId": "17195202",
+          "releaseDate": "2026-12-17",
+          "securityDate": "2026-12-05",
+          "url": "https://dl.google.com/developers/android/cinnamonbun/images/factory/stallion_beta-dp11.261109.014-factory-e095746c.zip"
         }
       ]
     },
