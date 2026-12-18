@@ -1,24 +1,24 @@
 # Build Fields
 MANUFACTURER=Google
 MODEL=Pixel 7 Pro
-FINGERPRINT=google/cheetah_beta/cheetah:DEV/DP21.261120.006/17058340:user/release-keys
+FINGERPRINT=google/cheetah_beta/cheetah:DEV/DP21.261204.009/17239458:user/release-keys
 BRAND=google
 PRODUCT=cheetah_beta
 DEVICE=cheetah
 RELEASE=DEV
-ID=DP21.261120.006
-INCREMENTAL=17058340
+ID=DP21.261204.009
+INCREMENTAL=17239458
 TYPE=user
 TAGS=release-keys
-SECURITY_PATCH=2026-11-05
+SECURITY_PATCH=2026-12-05
 DEVICE_INITIAL_SDK_INT=33
 
 # System Properties
-ro.build.fingerprint=google/cheetah_beta/cheetah:DEV/DP21.261120.006/17058340:user/release-keys
-ro.build.id=DP21.261120.006
+ro.build.fingerprint=google/cheetah_beta/cheetah:DEV/DP21.261204.009/17239458:user/release-keys
+ro.build.id=DP21.261204.009
 ro.product.device=cheetah
 ro.product.name=cheetah_beta
-ro.build.version.security_patch=2026-11-05
+ro.build.version.security_patch=2026-12-05
 ro.board.first_api_level=32
 ro.product.first_api_level=33
 
@@ -31,11 +31,11 @@ spoofVendingFinger=0
 spoofVendingSdk=0
 verboseLogs=0
 
-# Released: 2026-12-05
-# Estimated Expiry: 2027-01-16
+# Released: 2026-12-17
+# Estimated Expiry: 2027-01-28
 
 # previewMetadata:
-#   id: daifuku-beta1
+#   id: daifuku-beta2
 #   releaseTrackName: Android 18
-#   releaseTrackVersionName: Beta 1
-# Factory img: https://dl.google.com/developers/android/daifuku/images/factory/cheetah_beta-dp21.261120.006-factory-9fb2a325.zip
+#   releaseTrackVersionName: Beta 2
+# Factory img: https://dl.google.com/developers/android/daifuku/images/factory/cheetah_beta-dp21.261204.009-factory-ff88badd.zip
